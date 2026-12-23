@@ -2,65 +2,60 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Meu Primeiro Site</title>
-
-  <!-- Aqui começa o CSS! Tudo dentro de <style> serve para embelezar o site -->
-  <style>
-    /* O "body" afeta a página inteira */
-    body {
-      font-family: Arial, sans-serif; /* Muda a fonte do texto */
-      background-color: #f0f8ff; /* Pinta o fundo de um azul bem clarinho */
-      color: #333333; /* Deixa o texto cinza escuro (mais suave que o preto) */
-      text-align: center; /* Centraliza tudo na tela */
-      padding: 20px;
-    }
-
-    /* Estilizando apenas o título principal */
-    h1 { color: #0056b3;
-  font-family: Georgia, serif;
-  font-size: 64px;
-  font-weight: bold;
-  letter-spacing: 2px;
-     
-    }
-
-    /* Estilizando a imagem */
-    img {
-      border-radius: 15px; /* Arredonda as pontas da imagem */
-      box-shadow: 2px 2px 10px rgba(0,0,0,0.3); /* Cria uma sombra estilosa */
-    }
-
-    /* Ajustando a lista para ela ficar centralizada, mas com o texto à esquerda */
-    ul {
-      display: inline-block;
-      text-align: left;
-      background-color: white;
-      padding: 20px 40px;
-      border-radius: 10px;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jornada de Evolução | Cleyton Gouvea</title>
+  <link rel="stylesheet" href="estilo.css">
 </head>
-
 <body>
-  <h1>Jornada De Evolução</h1>
-  <br>
-  <a href="sobre.html" style="display: inline-block; background-color: #0056b3; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Sobre Mim</a>
- <a href="fotos_certificados.html" style="display: inline-block; background-color: #0056b3; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-left: 10px;">📸 Fotos e Certificados</a>
-  <br><br>
-  <p>Este é o meu primeiro site e eu estou aprendendo a criar páginas na web.</p>
-</p>
-
-  <h2>Meus Objetivos de Aprendizado:</h2>
-  <ul>
-    <li>Aprender a estruturar com HTML</li>
-    <li>Aprender a colorir e estilizar com CSS</li>
-    <li>Publicar meu site para o mundo ver</li>
-  </ul>
-<h2>A Evolução Durante o Processo:</h2>
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxRiZ3IOkjlVHTgvGeq7NZ0lzSrwsbDhBtDfokB5PrOg&s=10" alt="Evolução do macaco até o homem de terno">
-
-<h2>Um Link Útil:</h2>
-<p>Sempre que eu tiver dúvidas, vou pesquisar no <a href="https://www.google.com" target="_blank">Google</a>.</p>
-
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 32" width="42" aria-hidden="true">
+        <path fill="#1046ab" d="M0 30v-5h4v-5h4v-5h4v-5h6v5h4v5h4v5h4v5z"/>
+        <path fill="#1674ff" d="M10 30v-5h3v-5h4v-5h3v-5h4V5h4v5h3v5h3v5h3v5h3v5z"/>
+        <path fill="#fff" d="M20 15h11v4h-4v-2h-4v3h-3z"/>
+      </svg>
+      Cleyton Gouvea
+    </a>
+    <nav aria-label="Principal">
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="sobre.html">Sobre mim</a>
+      <a href="fotos_certificados.html">Fotos e certificados</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Jornada de<br><span>Evolução</span></h1>
+      <p>Este é o meu primeiro site e estou aprendendo a criar páginas na web.</p>
+      <a class="button" href="sobre.html">Sobre mim <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <div class="wrap">
+    <section class="goals">
+      <h2>Meus objetivos de aprendizado</h2>
+      <ul>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 28 28"><path d="M9 6H6v3H3v3H0v3h3v3h3v3h3v-4H6v-2H4v-3h2v-2h3zm10 0h3v3h3v3h3v3h-3v3h-3v3h-3v-4h3v-2h2v-3h-2v-2h-3zM15 3h3l-5 21h-3z"/></svg>
+          <div><h3>HTML</h3><p>Aprender a estruturar páginas com HTML.</p></div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 28 28"><path d="M21 1h5v5h-2v3h-3v3h-3v3h-3v3H9v-7h3V9h3V6h3V4h3zM5 15h6v7H9v2H1v-2h2v-5h2z"/><path fill="#fff" d="M12 12h2v2h2v2h-2v-2h-2z"/></svg>
+          <div><h3>CSS</h3><p>Aprender a usar cores e estilos com CSS.</p></div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 28 28"><path d="M18 2h8v8h-2v4h-3v3h-3v6h-3v2h-3v-6H9v-3H3v-3h2v-3h6V7h3V4h4z"/><path fill="white" d="M17 7h4v4h-4z"/><path fill="#ff8038" d="M5 18h5v4H7v2H3v-3h2z"/></svg>
+          <div><h3>Publicação</h3><p>Publicar meu site para o mundo ver.</p></div>
+        </li>
+      </ul>
+    </section>
+    <section class="evolution">
+      <h2>A evolução durante o processo</h2>
+      <img src="evolucao.jpg" width="642" height="360" alt="Do macaco ao robô em seis etapas de evolução">
+    </section>
+    <p class="tip">Quando tenho dúvidas, pesquiso no <a href="https://www.google.com" target="_blank" rel="noopener">Google ↗</a></p>
+  </div>
+</main>
 </body>
 </html>

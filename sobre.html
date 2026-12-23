@@ -2,41 +2,39 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Sobre Mim</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f0f8ff;
-      color: #333333;
-      text-align: center;
-      padding: 20px;
-    }
-    h1 { color: #0056b3; }
-    /* Estilo para os botões do menu */
-    a {
-      display: inline-block;
-      background-color: #0056b3;
-      color: white;
-      padding: 10px 20px;
-      text-decoration: none;
-      border-radius: 5px;
-      margin: 10px;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre mim | Cleyton Gouvea</title>
+  <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<h1>Sobre Mim</h1>
-
-<div style="text-align: left; display: inline-block;">
-  <p><strong>Nome:</strong> Cleyton Junio Gouvea</p>
-  <p><strong>Idade:</strong> 53 anos</p>
-  <p><strong>Curso:</strong> Análise e Desenvolvimento de Sistemas (ADS)</p>
-  <p><strong>Instituição:</strong> Centro Universitário de Goiás (UniGoiás)</p>
-</div>
-
-<br><br>
-<a href="index.html">⬅ Voltar para a Página Inicial</a>
-
-
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 32" width="42" aria-hidden="true">
+        <path fill="#1046ab" d="M0 30v-5h4v-5h4v-5h4v-5h6v5h4v5h4v5h4v5z"/>
+        <path fill="#1674ff" d="M10 30v-5h3v-5h4v-5h3v-5h4V5h4v5h3v5h3v5h3v5h3v5z"/>
+        <path fill="#fff" d="M20 15h11v4h-4v-2h-4v3h-3z"/>
+      </svg>
+      Cleyton Gouvea
+    </a>
+    <nav aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html" aria-current="page">Sobre mim</a>
+      <a href="fotos_certificados.html">Fotos e certificados</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap detail">
+    <h1>Sobre mim</h1>
+    <dl>
+      <dt>Nome</dt><dd>Cleyton Junio Gouvea</dd>
+      <dt>Idade</dt><dd>53 anos</dd>
+      <dt>Curso</dt><dd>Análise e Desenvolvimento de Sistemas (ADS)</dd>
+      <dt>Instituição</dt><dd>Centro Universitário de Goiás (UniGoiás)</dd>
+    </dl>
+    <a class="back" href="index.html">← Voltar ao início</a>
+  </div>
+</main>
 </body>
 </html>
